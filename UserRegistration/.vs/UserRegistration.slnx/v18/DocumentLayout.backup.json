@@ -1,0 +1,202 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Dell\\Documents\\8th semester\\hcl training\\API.net\\UserRegistration\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1A3D2354-0E99-4A9D-AD88-3FCC930C8841}|UserRegistrationAPI\\UserRegistrationAPI.csproj|c:\\users\\dell\\documents\\8th semester\\hcl training\\api.net\\userregistration\\userregistrationapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A3D2354-0E99-4A9D-AD88-3FCC930C8841}|UserRegistrationAPI\\UserRegistrationAPI.csproj|solutionrelative:userregistrationapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A3D2354-0E99-4A9D-AD88-3FCC930C8841}|UserRegistrationAPI\\UserRegistrationAPI.csproj|c:\\users\\dell\\documents\\8th semester\\hcl training\\api.net\\userregistration\\userregistrationapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A3D2354-0E99-4A9D-AD88-3FCC930C8841}|UserRegistrationAPI\\UserRegistrationAPI.csproj|solutionrelative:userregistrationapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A3D2354-0E99-4A9D-AD88-3FCC930C8841}|UserRegistrationAPI\\UserRegistrationAPI.csproj|c:\\users\\dell\\documents\\8th semester\\hcl training\\api.net\\userregistration\\userregistrationapi\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A3D2354-0E99-4A9D-AD88-3FCC930C8841}|UserRegistrationAPI\\UserRegistrationAPI.csproj|solutionrelative:userregistrationapi\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A3D2354-0E99-4A9D-AD88-3FCC930C8841}|UserRegistrationAPI\\UserRegistrationAPI.csproj|c:\\users\\dell\\documents\\8th semester\\hcl training\\api.net\\userregistration\\userregistrationapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1A3D2354-0E99-4A9D-AD88-3FCC930C8841}|UserRegistrationAPI\\UserRegistrationAPI.csproj|solutionrelative:userregistrationapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Dell\\Documents\\8th semester\\hcl training\\API.net\\UserRegistration\\UserRegistrationAPI\\Migrations\\20260501014740_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:UserRegistrationAPI\\Migrations\\20260501014740_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A3D2354-0E99-4A9D-AD88-3FCC930C8841}|UserRegistrationAPI\\UserRegistrationAPI.csproj|c:\\users\\dell\\documents\\8th semester\\hcl training\\api.net\\userregistration\\userregistrationapi\\userregistrationapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1A3D2354-0E99-4A9D-AD88-3FCC930C8841}|UserRegistrationAPI\\UserRegistrationAPI.csproj|solutionrelative:userregistrationapi\\userregistrationapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A3D2354-0E99-4A9D-AD88-3FCC930C8841}|UserRegistrationAPI\\UserRegistrationAPI.csproj|c:\\users\\dell\\documents\\8th semester\\hcl training\\api.net\\userregistration\\userregistrationapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1A3D2354-0E99-4A9D-AD88-3FCC930C8841}|UserRegistrationAPI\\UserRegistrationAPI.csproj|solutionrelative:userregistrationapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Dell\\Documents\\8th semester\\hcl training\\API.net\\UserRegistration\\UserRegistrationAPI\\Migrations\\20260501014339_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:UserRegistrationAPI\\Migrations\\20260501014339_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A3D2354-0E99-4A9D-AD88-3FCC930C8841}|UserRegistrationAPI\\UserRegistrationAPI.csproj|c:\\users\\dell\\documents\\8th semester\\hcl training\\api.net\\userregistration\\userregistrationapi\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A3D2354-0E99-4A9D-AD88-3FCC930C8841}|UserRegistrationAPI\\UserRegistrationAPI.csproj|solutionrelative:userregistrationapi\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A3D2354-0E99-4A9D-AD88-3FCC930C8841}|UserRegistrationAPI\\UserRegistrationAPI.csproj|c:\\users\\dell\\documents\\8th semester\\hcl training\\api.net\\userregistration\\userregistrationapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A3D2354-0E99-4A9D-AD88-3FCC930C8841}|UserRegistrationAPI\\UserRegistrationAPI.csproj|solutionrelative:userregistrationapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Dell\\Documents\\8th semester\\hcl training\\API.net\\UserRegistration\\UserRegistrationAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "UserRegistrationAPI\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Dell\\Documents\\8th semester\\hcl training\\API.net\\UserRegistration\\UserRegistrationAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "UserRegistrationAPI\\Properties\\launchSettings.json",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAB4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-01T01:48:30.283Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "20260501014740_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Documents\\8th semester\\hcl training\\API.net\\UserRegistration\\UserRegistrationAPI\\Migrations\\20260501014740_InitialCreate.cs",
+              "RelativeDocumentMoniker": "UserRegistrationAPI\\Migrations\\20260501014740_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\Dell\\Documents\\8th semester\\hcl training\\API.net\\UserRegistration\\UserRegistrationAPI\\Migrations\\20260501014740_InitialCreate.cs",
+              "RelativeToolTip": "UserRegistrationAPI\\Migrations\\20260501014740_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-01T01:47:40.666Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "20260501014339_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Documents\\8th semester\\hcl training\\API.net\\UserRegistration\\UserRegistrationAPI\\Migrations\\20260501014339_InitialCreate.cs",
+              "RelativeDocumentMoniker": "UserRegistrationAPI\\Migrations\\20260501014339_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\Dell\\Documents\\8th semester\\hcl training\\API.net\\UserRegistration\\UserRegistrationAPI\\Migrations\\20260501014339_InitialCreate.cs",
+              "RelativeToolTip": "UserRegistrationAPI\\Migrations\\20260501014339_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-01T01:43:39.951Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserRegistrationAPI",
+              "DocumentMoniker": "C:\\Users\\Dell\\Documents\\8th semester\\hcl training\\API.net\\UserRegistration\\UserRegistrationAPI\\UserRegistrationAPI.csproj",
+              "RelativeDocumentMoniker": "UserRegistrationAPI\\UserRegistrationAPI.csproj",
+              "ToolTip": "C:\\Users\\Dell\\Documents\\8th semester\\hcl training\\API.net\\UserRegistration\\UserRegistrationAPI\\UserRegistrationAPI.csproj",
+              "RelativeToolTip": "UserRegistrationAPI\\UserRegistrationAPI.csproj",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-01T01:41:07.177Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Documents\\8th semester\\hcl training\\API.net\\UserRegistration\\UserRegistrationAPI\\Program.cs",
+              "RelativeDocumentMoniker": "UserRegistrationAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\Dell\\Documents\\8th semester\\hcl training\\API.net\\UserRegistration\\UserRegistrationAPI\\Program.cs",
+              "RelativeToolTip": "UserRegistrationAPI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-01T01:26:15.077Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Dell\\Documents\\8th semester\\hcl training\\API.net\\UserRegistration\\UserRegistrationAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "UserRegistrationAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\Dell\\Documents\\8th semester\\hcl training\\API.net\\UserRegistration\\UserRegistrationAPI\\appsettings.json",
+              "RelativeToolTip": "UserRegistrationAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAACHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-01T01:23:19.931Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Documents\\8th semester\\hcl training\\API.net\\UserRegistration\\UserRegistrationAPI\\DTOs\\UserDto.cs",
+              "RelativeDocumentMoniker": "UserRegistrationAPI\\DTOs\\UserDto.cs",
+              "ToolTip": "C:\\Users\\Dell\\Documents\\8th semester\\hcl training\\API.net\\UserRegistration\\UserRegistrationAPI\\DTOs\\UserDto.cs",
+              "RelativeToolTip": "UserRegistrationAPI\\DTOs\\UserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAB3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-01T01:17:38.221Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Documents\\8th semester\\hcl training\\API.net\\UserRegistration\\UserRegistrationAPI\\Models\\User.cs",
+              "RelativeDocumentMoniker": "UserRegistrationAPI\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Dell\\Documents\\8th semester\\hcl training\\API.net\\UserRegistration\\UserRegistrationAPI\\Models\\User.cs",
+              "RelativeToolTip": "UserRegistrationAPI\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-01T01:16:54.465Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Documents\\8th semester\\hcl training\\API.net\\UserRegistration\\UserRegistrationAPI\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "UserRegistrationAPI\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Dell\\Documents\\8th semester\\hcl training\\API.net\\UserRegistration\\UserRegistrationAPI\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "UserRegistrationAPI\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-01T01:16:21.732Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Documents\\8th semester\\hcl training\\API.net\\UserRegistration\\UserRegistrationAPI\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "UserRegistrationAPI\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\Dell\\Documents\\8th semester\\hcl training\\API.net\\UserRegistration\\UserRegistrationAPI\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "UserRegistrationAPI\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAmwCUAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-01T01:15:42.383Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
